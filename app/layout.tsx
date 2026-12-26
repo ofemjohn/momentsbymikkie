@@ -1,26 +1,24 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Manrope, Petit_Formal_Script } from "next/font/google";
+import { Instrument_Serif, Instrument_Sans } from "next/font/google";
 import { siteConfig } from "@/data/site";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-});
-
-const manrope = Manrope({
-  variable: "--font-manrope",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
-const signature = Petit_Formal_Script({
-  variable: "--font-signature",
+// Instrument Serif + Instrument Sans: a typeface pair released together by
+// the same studio, used deliberately instead of a script font — the
+// italic serif carries the "signature" accent role that a cursive face
+// (Petit Formal Script) used to, without the generic wedding-template look.
+const instrumentSerif = Instrument_Serif({
+  variable: "--font-instrument-serif",
   subsets: ["latin"],
   weight: "400",
+  style: ["normal", "italic"],
+  display: "swap",
+});
+
+const instrumentSans = Instrument_Sans({
+  variable: "--font-instrument-sans",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
@@ -55,7 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${cormorant.variable} ${manrope.variable} ${signature.variable} h-full antialiased`}
+      className={`${instrumentSerif.variable} ${instrumentSans.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <body

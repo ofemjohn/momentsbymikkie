@@ -55,7 +55,7 @@ export function Hero() {
             <h1 className="font-display leading-[0.92] text-warm-white">
               <span className="block text-6xl font-medium sm:text-7xl md:text-[6.5rem]">Stories</span>
               <span className="block text-6xl font-medium sm:text-7xl md:text-[6.5rem]">That Live</span>
-              <span className="relative -mt-2 block pl-1 font-signature text-6xl font-normal text-rust-glow sm:text-7xl md:-mt-4 md:text-8xl">
+              <span className="relative block pl-1 font-display text-6xl italic font-normal text-rust-glow sm:text-7xl md:text-8xl">
                 Forever
               </span>
             </h1>

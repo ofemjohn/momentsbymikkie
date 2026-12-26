@@ -12,11 +12,12 @@ type LogoProps = {
 };
 
 /**
- * The momentsbymikkie brand mark: the double-exposure "M" monogram
- * (see Submark) paired with the wordmark — "moments by" in the display
- * serif, "mikkie" in the signature script and the rust accent, "PHOTO &
- * FILM" tracked out beneath in the UI sans. Recreated in type/SVG rather
- * than a raster logo file.
+ * The momentsbymikkie brand mark: the double-exposure "M" monogram (see
+ * Submark) paired with the wordmark. "moments" and "mikkie" are set at the
+ * same size in the display serif — roman and italic of the same face,
+ * rather than two mismatched sizes — with "by" reduced to a small tracked
+ * connector in between, and "PHOTO & FILM" tracked out beneath in the UI
+ * sans. Recreated in type/SVG rather than a raster logo file.
  */
 export function Logo({
   theme = "light",
@@ -27,7 +28,7 @@ export function Logo({
 }: LogoProps) {
   const ink = theme === "light" ? "text-ink" : "text-warm-white";
   const descriptorInk = theme === "light" ? "text-ink/60" : "text-warm-white/65";
-  const scriptAccent = theme === "light" ? "text-rust" : "text-rust-glow";
+  const accent = theme === "light" ? "text-rust" : "text-rust-glow";
 
   return (
     <span
@@ -40,10 +41,20 @@ export function Logo({
       {showMark ? (
         <Submark theme={theme} variant="outline" className="h-[1.7em] w-[1.7em] shrink-0" />
       ) : null}
-      <span className="flex flex-col items-start gap-0.5">
-        <span className={cn("font-display text-[1.5em] leading-none tracking-tight", ink)}>
-          moments<span className="font-normal">by</span>
-          <span className={cn("font-signature ml-[0.08em] text-[1.2em] font-normal", scriptAccent)}>
+      <span className="flex flex-col items-start gap-1">
+        <span className="flex items-baseline gap-[0.22em]">
+          <span className={cn("font-display text-[1.5em] leading-none tracking-tight", ink)}>
+            moments
+          </span>
+          <span
+            className={cn(
+              "font-sans text-[0.4em] font-semibold uppercase tracking-[0.25em]",
+              descriptorInk,
+            )}
+          >
+            by
+          </span>
+          <span className={cn("font-display text-[1.5em] italic leading-none tracking-tight", accent)}>
             mikkie
           </span>
         </span>

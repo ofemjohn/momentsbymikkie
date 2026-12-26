@@ -27,7 +27,7 @@ export function AboutMikkie() {
             eyebrow="The Person Behind the Lens"
             headline={
               <>
-                Hi, I&apos;m <span className="font-signature text-[1.15em] font-normal text-rust-glow">Mikkie</span>
+                Hi, I&apos;m <span className="font-display italic font-normal text-rust-glow">Mikkie</span>
               </>
             }
             theme="dark"

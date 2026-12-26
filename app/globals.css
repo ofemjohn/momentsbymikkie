@@ -29,9 +29,8 @@
   --color-rust-dim: var(--color-rust-dim);
   --color-rust-glow: var(--color-rust-glow);
 
-  --font-display: var(--font-cormorant), "Cormorant Garamond", serif;
-  --font-sans: var(--font-manrope), "Manrope", sans-serif;
-  --font-signature: var(--font-signature), "Petit Formal Script", cursive;
+  --font-display: var(--font-instrument-serif), "Instrument Serif", serif;
+  --font-sans: var(--font-instrument-sans), "Instrument Sans", sans-serif;
 
   --animate-fade-up: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   --animate-fade-in: fade-in 0.8s ease forwards;

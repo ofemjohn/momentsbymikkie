@@ -32,7 +32,7 @@ export function Submark({ theme = "light", variant = "outline", className }: Sub
         x="35"
         y="42"
         textAnchor="middle"
-        fontFamily="var(--font-display), 'Cormorant Garamond', serif"
+        fontFamily="var(--font-display), 'Instrument Serif', serif"
         fontSize="32"
         fill={rust}
         opacity="0.65"
@@ -43,7 +43,7 @@ export function Submark({ theme = "light", variant = "outline", className }: Sub
         x="29"
         y="38"
         textAnchor="middle"
-        fontFamily="var(--font-display), 'Cormorant Garamond', serif"
+        fontFamily="var(--font-display), 'Instrument Serif', serif"
         fontSize="32"
         fill={textFill}
       >

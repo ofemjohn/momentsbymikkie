@@ -40,7 +40,7 @@ export function Contact() {
           <h2 className="font-display text-5xl font-medium leading-[1.03] text-warm-white sm:text-6xl md:text-7xl">
             Have a Story
             <br />
-            Worth <span className="font-signature font-normal italic">Capturing</span>?
+            Worth <span className="font-display font-normal italic">Capturing</span>?
           </h2>
           <p className="mx-auto mt-6 max-w-md font-sans text-[0.95rem] leading-relaxed text-warm-white/80">
             I&apos;d love to hear about what you&apos;re planning. Get in touch and let&apos;s create
