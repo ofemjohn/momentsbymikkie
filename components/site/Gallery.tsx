@@ -59,13 +59,14 @@ export function Gallery() {
           className="mb-12 lg:mb-14"
         />
 
-        <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
+        <div className="columns-1 sm:columns-2 lg:columns-3">
           {filtered.map((item, i) => (
             <GalleryItem
               key={item.id}
               item={item}
               onOpen={() => setLightboxIndex(i)}
               delay={(i % 6) * 60}
+              index={i}
             />
           ))}
         </div>
