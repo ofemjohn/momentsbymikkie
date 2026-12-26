@@ -13,19 +13,33 @@ export default function AppleIcon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#11110F",
+          background: "#0E0D0C",
         }}
       >
         <span
           style={{
+            position: "absolute",
             fontFamily: "Georgia, serif",
-            fontSize: 104,
+            fontSize: 108,
+            color: "#B8451F",
+            opacity: 0.65,
+            lineHeight: 1,
+            transform: "translate(10px, 16px)",
+          }}
+        >
+          M
+        </span>
+        <span
+          style={{
+            position: "absolute",
+            fontFamily: "Georgia, serif",
+            fontSize: 108,
             color: "#FAF8F4",
             lineHeight: 1,
             transform: "translateY(6px)",
           }}
         >
-          m
+          M
         </span>
       </div>
     ),

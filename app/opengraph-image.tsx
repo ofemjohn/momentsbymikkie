@@ -17,13 +17,30 @@ export default function OpengraphImage() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          background: "linear-gradient(135deg, #11110F 0%, #191917 55%, #3a3129 100%)",
+          background: "linear-gradient(135deg, #0E0D0C 0%, #191917 55%, #3a2318 100%)",
         }}
       >
+        <div style={{ display: "flex", position: "relative", width: 86, height: 86, marginBottom: 28 }}>
+          <span
+            style={{
+              position: "absolute",
+              fontFamily: "Georgia, serif",
+              fontSize: 64,
+              color: "#B8451F",
+              opacity: 0.65,
+              transform: "translate(6px, 6px)",
+            }}
+          >
+            M
+          </span>
+          <span style={{ position: "absolute", fontFamily: "Georgia, serif", fontSize: 64, color: "#FAF8F4" }}>
+            M
+          </span>
+        </div>
         <div style={{ display: "flex", alignItems: "baseline", fontFamily: "Georgia, serif" }}>
           <span style={{ fontSize: 64, color: "#FAF8F4" }}>moments</span>
           <span style={{ fontSize: 64, color: "#FAF8F4", fontStyle: "italic" }}>by</span>
-          <span style={{ fontSize: 72, color: "#A99D8D", fontStyle: "italic", marginLeft: 8 }}>
+          <span style={{ fontSize: 72, color: "#E0693A", fontStyle: "italic", marginLeft: 8 }}>
             mikkie
           </span>
         </div>

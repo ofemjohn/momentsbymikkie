@@ -14,19 +14,32 @@ export default function Icon() {
           alignItems: "center",
           justifyContent: "center",
           borderRadius: "50%",
-          background: "#11110F",
+          background: "#0E0D0C",
         }}
       >
         <span
           style={{
+            position: "absolute",
             fontFamily: "Georgia, serif",
-            fontSize: 20,
-            color: "#FAF8F4",
+            fontSize: 21,
+            color: "#B8451F",
+            opacity: 0.65,
             lineHeight: 1,
-            transform: "translateY(1px)",
+            transform: "translate(2px, 2px)",
           }}
         >
-          m
+          M
+        </span>
+        <span
+          style={{
+            position: "absolute",
+            fontFamily: "Georgia, serif",
+            fontSize: 21,
+            color: "#FAF8F4",
+            lineHeight: 1,
+          }}
+        >
+          M
         </span>
       </div>
     ),
