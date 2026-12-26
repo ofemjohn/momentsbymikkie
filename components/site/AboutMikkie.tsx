@@ -8,21 +8,28 @@ export function AboutMikkie() {
   return (
     <section id="about" className="scroll-mt-20 bg-near-black py-24 sm:py-28 lg:py-32">
       <div className="mx-auto grid max-w-[1600px] grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)_minmax(0,0.6fr)] lg:gap-14 lg:px-12">
-        <Reveal className="relative aspect-[4/5] w-full overflow-hidden bg-charcoal lg:aspect-auto">
-          <Image
-            src="/images/about/mikkie.svg"
-            alt="Placeholder — a real photograph of Mikkie at work will appear here"
-            fill
-            sizes="(min-width: 1024px) 28vw, 100vw"
-            loading="lazy"
-            className="object-cover"
-          />
+        <Reveal className="relative aspect-[4/5] w-full lg:aspect-auto">
+          <div aria-hidden className="absolute -bottom-4 -right-4 h-full w-full border border-rust/60 sm:-bottom-5 sm:-right-5" />
+          <div className="relative h-full w-full overflow-hidden bg-charcoal">
+            <Image
+              src="/images/about/mikkie.svg"
+              alt="Placeholder — a real photograph of Mikkie at work will appear here"
+              fill
+              sizes="(min-width: 1024px) 28vw, 100vw"
+              loading="lazy"
+              className="object-cover"
+            />
+          </div>
         </Reveal>
 
         <div className="flex flex-col gap-6">
           <SectionHeading
             eyebrow="The Person Behind the Lens"
-            headline="Hi, I'm Mikkie"
+            headline={
+              <>
+                Hi, I&apos;m <span className="font-signature text-[1.15em] font-normal text-rust-glow">Mikkie</span>
+              </>
+            }
             theme="dark"
             as="h2"
           />

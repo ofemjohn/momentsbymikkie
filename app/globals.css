@@ -1,13 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --color-near-black: #11110f;
+  --color-near-black: #0e0d0c;
   --color-charcoal: #191917;
-  --color-warm-cream: #f4f0e9;
-  --color-warm-white: #faf8f4;
+  --color-warm-cream: #f4ede2;
+  --color-warm-white: #faf7f2;
   --color-taupe: #a99d8d;
   --color-muted-brown: #887668;
   --color-ink: #191816;
+
+  --color-rust: #b8451f;
+  --color-rust-dim: #8f3818;
+  --color-rust-glow: #e0693a;
 
   --border-dark-subtle: rgba(25, 24, 22, 0.15);
   --border-light-subtle: rgba(255, 255, 255, 0.18);
@@ -21,6 +25,9 @@
   --color-taupe: var(--color-taupe);
   --color-muted-brown: var(--color-muted-brown);
   --color-ink: var(--color-ink);
+  --color-rust: var(--color-rust);
+  --color-rust-dim: var(--color-rust-dim);
+  --color-rust-glow: var(--color-rust-glow);
 
   --font-display: var(--font-cormorant), "Cormorant Garamond", serif;
   --font-sans: var(--font-manrope), "Manrope", sans-serif;
@@ -28,6 +35,7 @@
 
   --animate-fade-up: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   --animate-fade-in: fade-in 0.8s ease forwards;
+  --animate-marquee: marquee 32s linear infinite;
 
   @keyframes fade-up {
     from {
@@ -46,6 +54,15 @@
     }
     to {
       opacity: 1;
+    }
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
     }
   }
 }
@@ -96,12 +113,42 @@ body {
 }
 
 ::selection {
-  background: var(--color-near-black);
+  background: var(--color-rust);
   color: var(--color-warm-white);
 }
 
 /* Thin, editorial focus ring instead of the default browser outline */
 :focus-visible {
-  outline: 1.5px solid var(--color-near-black);
+  outline: 1.5px solid var(--color-rust);
   outline-offset: 3px;
+}
+
+/* Subtle film-grain texture, layered over dark sections for a tactile,
+   cinematic feel. Pure CSS (SVG noise, no image request). */
+.bg-grain {
+  position: relative;
+  isolation: isolate;
+}
+
+.bg-grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.5;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  background-size: 180px 180px;
+}
+
+/* Infinite horizontal ticker: duplicate the track content, translate one copy width */
+.marquee-track {
+  animation: marquee 32s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
 }

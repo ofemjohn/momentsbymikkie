@@ -46,7 +46,7 @@ export function Gallery() {
                   className={cn(
                     "shrink-0 border px-4 py-2 font-sans text-[0.65rem] font-medium uppercase tracking-[0.2em] transition-colors",
                     filter === key
-                      ? "border-warm-white bg-warm-white text-near-black"
+                      ? "border-rust bg-rust text-warm-white"
                       : "border-warm-white/25 text-warm-white/70 hover:border-warm-white/60 hover:text-warm-white",
                   )}
                 >

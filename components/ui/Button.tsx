@@ -7,6 +7,8 @@ const base =
 const variants = {
   solid: "bg-ink text-warm-white hover:bg-charcoal",
   "solid-inverse": "bg-warm-white text-ink hover:bg-warm-cream",
+  accent: "bg-rust text-warm-white hover:bg-rust-dim",
+  "accent-outline": "border border-rust text-rust hover:bg-rust hover:text-warm-white",
   outline: "border border-ink/25 text-ink hover:border-ink/60",
   "outline-inverse": "border border-warm-white/35 text-warm-white hover:border-warm-white/70",
   ghost: "text-ink hover:text-muted-brown",

@@ -3,6 +3,17 @@ import { ArrowUpRight } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { featuredCategories, categoryLabels } from "@/data/portfolio";
+import { cn } from "@/lib/utils";
+
+// Asymmetric bento layout: one large lead card, one secondary, three even
+// smaller ones below. Indexed to featuredCategories, which always has 5 items.
+const spans = [
+  "lg:col-span-7 h-[360px] sm:h-[460px] lg:h-[560px]",
+  "lg:col-span-5 h-[360px] sm:h-[460px] lg:h-[560px]",
+  "lg:col-span-4 h-[320px] sm:h-[380px]",
+  "lg:col-span-4 h-[320px] sm:h-[380px]",
+  "lg:col-span-4 h-[320px] sm:h-[380px]",
+];
 
 export function FeaturedWork() {
   return (
@@ -24,27 +35,41 @@ export function FeaturedWork() {
           className="mb-12 lg:mb-16"
         />
 
-        <div className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-5">
+        <div className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-12">
           {featuredCategories.map(({ category, image, alt }, i) => (
-            <Reveal key={category} delay={i * 80} className="min-w-[72%] shrink-0 snap-start sm:min-w-0 sm:shrink">
-              <a href="#selected-galleries" className="group block">
-                <div className="relative aspect-[4/5] w-full overflow-hidden bg-charcoal">
-                  <Image
-                    src={image}
-                    alt={alt}
-                    fill
-                    sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 72vw"
-                    loading="lazy"
-                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
-                  />
-                  <div className="absolute inset-0 bg-near-black/0 transition-colors duration-500 group-hover:bg-near-black/10" />
-                </div>
-                <div className="mt-4 flex items-center justify-between border-t border-ink/10 pt-3">
-                  <span className="font-sans text-xs font-semibold uppercase tracking-[0.2em] text-ink">
+            <Reveal
+              key={category}
+              delay={i * 80}
+              className={cn(
+                "min-w-[78%] shrink-0 snap-start sm:min-w-0 sm:shrink lg:col-span-12",
+                spans[i],
+              )}
+            >
+              <a href="#selected-galleries" className="group relative block h-full w-full overflow-hidden bg-charcoal">
+                <Image
+                  src={image}
+                  alt={alt}
+                  fill
+                  sizes="(min-width: 1024px) 50vw, (min-width: 640px) 50vw, 78vw"
+                  loading="lazy"
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-near-black/80 via-near-black/0 to-near-black/0 transition-colors duration-500 group-hover:from-near-black/90" />
+                <div
+                  aria-hidden
+                  className="absolute inset-x-0 top-0 h-[3px] origin-left scale-x-0 bg-rust transition-transform duration-500 group-hover:scale-x-100"
+                />
+
+                <span className="absolute right-4 top-4 font-display text-sm text-warm-white/50">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+
+                <div className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-2 p-5 sm:p-6">
+                  <span className="font-display text-2xl italic text-warm-white sm:text-3xl">
                     {categoryLabels[category]}
                   </span>
                   <ArrowUpRight
-                    className="h-4 w-4 -translate-x-1 text-ink/50 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
+                    className="h-5 w-5 -translate-x-1 text-warm-white opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
                     strokeWidth={1.5}
                   />
                 </div>

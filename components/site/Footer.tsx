@@ -25,7 +25,7 @@ export function Footer() {
             <a
               key={item.href}
               href={item.href}
-              className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-warm-white/65 transition-colors hover:text-warm-white"
+              className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-warm-white/65 transition-colors hover:text-rust-glow"
             >
               {item.label}
             </a>
@@ -41,7 +41,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer noopener"
                   aria-label={label}
-                  className="text-warm-white/65 transition-colors hover:text-warm-white"
+                  className="text-warm-white/65 transition-colors hover:text-rust-glow"
                 >
                   <Icon className="h-4 w-4" />
                 </a>

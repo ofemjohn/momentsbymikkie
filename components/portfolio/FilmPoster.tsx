@@ -44,7 +44,7 @@ export function FilmPoster({ film, onPlay, size = "featured", active = false }: 
       >
         <span
           className={cn(
-            "flex items-center justify-center rounded-full border border-warm-white/70 text-warm-white transition-transform duration-300 group-hover:scale-110 group-hover:bg-warm-white group-hover:text-near-black",
+            "flex items-center justify-center rounded-full border border-warm-white/70 text-warm-white transition-transform duration-300 group-hover:scale-110 group-hover:border-rust group-hover:bg-rust group-hover:text-warm-white",
             isFeatured ? "h-16 w-16" : "h-10 w-10",
           )}
         >

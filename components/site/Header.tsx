@@ -98,7 +98,7 @@ export function Header({ overlay = true }: HeaderProps) {
           ) : null}
           <Button
             href="/#contact"
-            variant={scrolled ? "outline" : "outline-inverse"}
+            variant={scrolled ? "accent-outline" : "outline-inverse"}
             className="px-6 py-2.5 text-[0.65rem]"
           >
             Let&apos;s Talk
