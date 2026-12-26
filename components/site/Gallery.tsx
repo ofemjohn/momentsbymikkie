@@ -24,10 +24,10 @@ export function Gallery() {
   );
 
   return (
-    <section id="selected-galleries" className="scroll-mt-20 bg-near-black py-24 sm:py-28 lg:py-32">
+    <section id="featured-work" className="scroll-mt-20 bg-near-black py-24 sm:py-28 lg:py-32">
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         <SectionHeading
-          eyebrow="Selected Galleries"
+          eyebrow="Featured Work"
           headline={
             <>
               Real People.
@@ -35,6 +35,7 @@ export function Gallery() {
               Real Moments.
             </>
           }
+          supporting="From intimate celebrations to bold brand stories — here's a look into my world."
           theme="dark"
           action={
             <div className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
