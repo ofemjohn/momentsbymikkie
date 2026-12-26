@@ -152,3 +152,29 @@ body {
     animation: none;
   }
 }
+
+/* Only ever toggled by CustomCursor, and only on fine-pointer devices with
+   no reduced-motion preference — see components/ui/CustomCursor.tsx */
+body.custom-cursor-active,
+body.custom-cursor-active * {
+  cursor: none !important;
+}
+
+/* Thin rule that draws in left-to-right once its [data-reveal] ancestor
+   becomes visible, instead of just appearing. */
+.reveal-line {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s;
+}
+
+[data-revealed="true"] .reveal-line {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-line {
+    transform: scaleX(1);
+    transition: none;
+  }
+}

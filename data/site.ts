@@ -19,6 +19,16 @@ export const siteConfig = {
   facebook: "",
 } as const;
 
+// Where finished work actually lives: Mikkie delivers final photo galleries
+// through Pixieset and final films through a shared Google Drive link.
+// TODO: Replace with Mikkie's real Pixieset client-login/portal URL and her
+// Drive folder/shortcut URL for film delivery. Empty values are hidden by
+// the components that read them — do not invent placeholder links.
+export const clientDelivery = {
+  pixiesetUrl: "",
+  driveUrl: "",
+} as const;
+
 export type NavItem = {
   label: string;
   href: string;

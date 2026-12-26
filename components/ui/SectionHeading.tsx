@@ -39,7 +39,7 @@ export function SectionHeading({
     >
       <Reveal className="flex flex-col gap-5">
         <span className={cn("flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.3em]", muted, align === "center" && "justify-center")}>
-          <span className="h-px w-8 bg-rust" aria-hidden />
+          <span className="reveal-line h-px w-8 bg-rust" aria-hidden />
           {eyebrow}
         </span>
         <Tag

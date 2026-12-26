@@ -31,12 +31,12 @@ export function Contact() {
       </span>
 
       <div className="relative mx-auto max-w-3xl px-5 text-center sm:px-8 lg:px-12">
-        <span className="mb-5 inline-flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.3em] text-warm-white/75">
-          <span className="h-px w-8 bg-warm-white/50" aria-hidden />
-          Let&apos;s Work Together
-          <span className="h-px w-8 bg-warm-white/50" aria-hidden />
-        </span>
         <Reveal>
+          <span className="mb-5 inline-flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.3em] text-warm-white/75">
+            <span className="reveal-line h-px w-8 bg-warm-white/50" aria-hidden />
+            Let&apos;s Work Together
+            <span className="reveal-line h-px w-8 bg-warm-white/50" aria-hidden />
+          </span>
           <h2 className="font-display text-5xl font-medium leading-[1.03] text-warm-white sm:text-6xl md:text-7xl">
             Have a Story
             <br />

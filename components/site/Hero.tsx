@@ -2,20 +2,24 @@ import Image from "next/image";
 import { Play } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Marquee } from "@/components/ui/Marquee";
+import { Reveal } from "@/components/ui/Reveal";
+import { HeroParallax } from "@/components/ui/HeroParallax";
 import { featuredCategories, categoryLabels } from "@/data/portfolio";
 
 export function Hero() {
   return (
     <section id="top" className="relative w-full overflow-hidden bg-near-black">
       <div className="bg-grain relative flex h-[95svh] min-h-[680px] w-full items-end overflow-hidden md:min-h-[800px]">
-        <Image
-          src="/images/hero/hero.svg"
-          alt="Placeholder — Mikkie's signature wedding photography will appear here"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
+        <HeroParallax>
+          <Image
+            src="/images/hero/hero.svg"
+            alt="Placeholder — Mikkie's signature wedding photography will appear here"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+        </HeroParallax>
         <div
           aria-hidden
           className="absolute inset-0 bg-gradient-to-t from-near-black/90 via-near-black/35 to-near-black/55"
@@ -43,9 +47,9 @@ export function Hero() {
         </div>
 
         <div className="relative z-10 flex w-full flex-col gap-12 px-5 pb-14 pt-32 sm:px-8 sm:pb-16 lg:px-12 lg:pb-20">
-          <div className="flex flex-col items-start gap-7 sm:max-w-3xl">
+          <Reveal className="flex flex-col items-start gap-7 sm:max-w-3xl">
             <span className="flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.35em] text-warm-white/75">
-              <span className="h-px w-8 bg-rust-glow" aria-hidden />
+              <span className="reveal-line h-px w-8 bg-rust-glow" aria-hidden />
               More Than Photos
             </span>
             <h1 className="font-display leading-[0.92] text-warm-white">
@@ -67,7 +71,7 @@ export function Hero() {
                 Watch Showreel
               </Button>
             </div>
-          </div>
+          </Reveal>
 
           <a
             href="#featured-work"

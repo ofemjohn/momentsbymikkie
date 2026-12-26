@@ -45,7 +45,11 @@ export function FeaturedWork() {
                 spans[i],
               )}
             >
-              <a href="#selected-galleries" className="group relative block h-full w-full overflow-hidden bg-charcoal">
+              <a
+                href="#selected-galleries"
+                data-cursor-interactive
+                className="group relative block h-full w-full overflow-hidden bg-charcoal"
+              >
                 <Image
                   src={image}
                   alt={alt}

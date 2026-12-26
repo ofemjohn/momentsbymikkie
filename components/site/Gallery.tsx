@@ -60,7 +60,12 @@ export function Gallery() {
 
         <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
           {filtered.map((item, i) => (
-            <GalleryItem key={item.id} item={item} onOpen={() => setLightboxIndex(i)} />
+            <GalleryItem
+              key={item.id}
+              item={item}
+              onOpen={() => setLightboxIndex(i)}
+              delay={(i % 6) * 60}
+            />
           ))}
         </div>
       </div>
