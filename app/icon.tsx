@@ -22,7 +22,7 @@ export default function Icon() {
             position: "absolute",
             fontFamily: "Georgia, serif",
             fontSize: 21,
-            color: "#B8451F",
+            color: "#D46A85",
             opacity: 0.65,
             lineHeight: 1,
             transform: "translate(2px, 2px)",

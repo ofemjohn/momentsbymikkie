@@ -26,7 +26,7 @@ export default function OpengraphImage() {
               position: "absolute",
               fontFamily: "Georgia, serif",
               fontSize: 64,
-              color: "#B8451F",
+              color: "#D46A85",
               opacity: 0.65,
               transform: "translate(6px, 6px)",
             }}
@@ -40,7 +40,7 @@ export default function OpengraphImage() {
         <div style={{ display: "flex", alignItems: "baseline", fontFamily: "Georgia, serif" }}>
           <span style={{ fontSize: 64, color: "#FAF8F4" }}>moments</span>
           <span style={{ fontSize: 64, color: "#FAF8F4", fontStyle: "italic" }}>by</span>
-          <span style={{ fontSize: 72, color: "#E0693A", fontStyle: "italic", marginLeft: 8 }}>
+          <span style={{ fontSize: 72, color: "#F2A6BD", fontStyle: "italic", marginLeft: 8 }}>
             mikkie
           </span>
         </div>

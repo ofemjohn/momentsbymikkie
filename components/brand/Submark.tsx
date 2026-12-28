@@ -15,7 +15,7 @@ type SubmarkProps = {
  */
 export function Submark({ theme = "light", variant = "outline", className }: SubmarkProps) {
   const ink = theme === "light" ? "#191816" : "#faf8f4";
-  const rust = "#b8451f";
+  const rust = "#d46a85";
   const fill = variant === "filled" ? ink : "none";
   const stroke = ink;
   const textFill = variant === "filled" ? (theme === "light" ? "#faf8f4" : "#191816") : ink;

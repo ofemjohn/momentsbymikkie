@@ -21,7 +21,7 @@ export default function AppleIcon() {
             position: "absolute",
             fontFamily: "Georgia, serif",
             fontSize: 108,
-            color: "#B8451F",
+            color: "#D46A85",
             opacity: 0.65,
             lineHeight: 1,
             transform: "translate(10px, 16px)",
